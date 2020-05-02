@@ -1,28 +1,28 @@
 Device:
-- id:'..'
-- eventDataType:'read/telemetry'
-- dataType:'..'
-- data:..
+- id:STRING
+- eventDataType:STRING('read/telemetry')
+- dataType:STRING
+- data:NUMERIC
 
 Device.Gateway:
-- id:'..'
-- eventDataType:'read/telemetry'
-- dataType:'..'
-- data:..
-- timeStamp:'..'
-- name:'..'
-- local:'..'
+- id:STRING
+- eventDataType:STRING('read/telemetry')
+- dataType:STRING
+- data:NUMERIC
 
-- processed:Bool
+- timeStamp:STRING
+- name:STRING
+- local:STRING
+- processed:BOOL
 
 Device.Gateway.Clud:
-- id:'..'
-- eventDataType:'read/telemetry'
-- dataType:'..'
-- data:..
-- timeStamp:'..'
-- name:'..'
-- local:'..'
+- id:STRING
+- eventDataType:STRING('read/telemetry')
+- dataType:STRING
+- data:NUMERIC
+- timeStamp:STRING
+- name:STRING
+- local:STRING
 
-- farmName:'..'
-- farmLocaton:'..'
+- farmName:STRING
+- farmGeoLocaton:STRING
