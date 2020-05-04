@@ -1,7 +1,7 @@
 Devices.Reads:
 - read:INTEGER*
 - id:STRING
-- eventDataType:STRING('read/telemetry')
+- eventDataType:STRING('read/status')
 - dataType:STRING
 - data:NUMERIC
 - timeStamp:STRING
